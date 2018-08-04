@@ -1,22 +1,41 @@
 Welcome to the piezo_flasher wiki!
 
+![piezo_flasher](img/piezo_flasher.jpg)
+
 ## パーツ一覧
 
+![Contents of the kit](img/IMG_6989.JPG)
 
+* 白色台紙 2枚
+* うちわ骨組み
+* PiezoFlasher本体（プログラム済）とPiezo素子
+* 固定用被覆針金 3本
+* 電池 CR2032
+* シリアル変換機（自分でプログラムを書き込むときに使用）
+* ケーブル（自分でプログラムを書き込むときに使用）
 
 ## 組み立て方
 
+![Finished image](img/IMG_6987.JPG)
+
+1. 台紙に好きな絵を書く
+1. 台紙をうちわ骨組みに貼る
+1. PiezoFlasher本体を被覆針金で３箇所固定する（針金の被覆が平べったくて穴に入りにくいですが、すぼめて入れてください）
+1. Piezo素子の裏側の両面テープの紙を剥がし、うちわに貼り付ける（あおいだときに曲がる位置に取り付けます）
+1. "+"と表記がある平の面を上にして、電池を横からスライドさせ入れる
+
 ## 遊び方
 
-* 電源をON
+* 電源のスライドスイッチをON側へ
 * あおぐ
-* 電源をOFF
+* 電源のスライドスイッチをOFF側へ
 
 ## ハック余地
 
 ### 自分の好きな曲を鳴らす
 
-このキットは回路図的には [こちら](https://www.arduino.cc/en/Tutorial/ArduinoToBreadboard) にある Minimal Circuit (Eliminating the External Clock) と同等で、ATmega328 を内蔵8 MHzクロックで駆動する構成です。
+このキットはArduino互換機になっているので、Arduino IDEを用いて好きにプログラムを書き換えることができます。
+回路図的には [こちら](https://www.arduino.cc/en/Tutorial/ArduinoToBreadboard) にある Minimal Circuit (Eliminating the External Clock) と同等で、ATmega328 を内蔵8 MHzクロックで駆動する構成です。
 https://www.arduino.cc/en/Tutorial/ArduinoToBreadboard
 
 #### Install board configuration
